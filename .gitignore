@@ -1,0 +1,6 @@
+# 忽略其他文件，只保留重构模块
+*
+!state_machine_refactor/
+!pid_module/
+!key_framework_freertos/
+!.gitignore
